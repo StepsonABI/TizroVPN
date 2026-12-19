@@ -1,14 +1,16 @@
-# Tizro VPN
+# Tizro VPN | تیزرو VPN
+
+## English
 
 Tizro VPN is an Android VPN app designed to make connecting simple.
 
-## Features
+### Features
 
 - **Automatic mode** — let the app handle the connection setup for you, so you can connect without working through manual configuration.
 - **Aether** — includes Aether as part of the app's connection options.
 - **Simple activation** — activate the app with an activation code issued through the official Telegram bot.
 
-## Download the APK
+### Download the APK
 
 Download the Android APK from the official Telegram bot:
 
@@ -16,7 +18,7 @@ Download the Android APK from the official Telegram bot:
 
 Open the bot in Telegram and follow its instructions to get the latest APK.
 
-## Activation
+### Activation
 
 1. Open [@tizro_vpn_robot](https://t.me/tizro_vpn_robot) in Telegram.
 2. Follow the bot's instructions to receive your activation code.
@@ -26,7 +28,7 @@ Open the bot in Telegram and follow its instructions to get the latest APK.
 
 Keep your activation code private and do not share it with anyone.
 
-## Getting started
+### Getting started
 
 1. Download the APK from [@tizro_vpn_robot](https://t.me/tizro_vpn_robot).
 2. Install it on your Android device.
@@ -34,6 +36,48 @@ Keep your activation code private and do not share it with anyone.
 4. Allow the Android VPN permission when prompted.
 5. Tap connect.
 
-## Support
+### Support
 
 For the APK, activation codes and help getting started, contact the official Telegram bot: [@tizro_vpn_robot](https://t.me/tizro_vpn_robot).
+
+---
+
+## فارسی
+
+تیزرو VPN یک برنامهٔ VPN برای اندروید است که برای ساده‌کردن اتصال طراحی شده است.
+
+### ویژگی‌ها
+
+- **حالت خودکار** — بگذارید برنامه تنظیمات اتصال را برای شما انجام دهد تا بدون پیکربندی دستی بتوانید متصل شوید.
+- **Aether** — گزینهٔ Aether به‌عنوان بخشی از گزینه‌های اتصال برنامه در دسترس است.
+- **فعال‌سازی ساده** — برنامه را با کد فعال‌سازی‌ای که از طریق ربات رسمی تلگرام صادر می‌شود فعال کنید.
+
+### دانلود فایل APK
+
+فایل APK اندروید را از ربات رسمی تلگرام دانلود کنید:
+
+**[@tizro_vpn_robot](https://t.me/tizro_vpn_robot)**
+
+ربات را در تلگرام باز کنید و دستورهای آن را برای دریافت جدیدترین فایل APK دنبال کنید.
+
+### فعال‌سازی
+
+1. ربات [@tizro_vpn_robot](https://t.me/tizro_vpn_robot) را در تلگرام باز کنید.
+2. دستورهای ربات را دنبال کنید تا کد فعال‌سازی خود را دریافت کنید.
+3. فایل APK دانلودشده از ربات را نصب کنید.
+4. برنامهٔ تیزرو VPN را باز کنید و هنگام درخواست، کد فعال‌سازی خود را وارد کنید.
+5. با حالت خودکار متصل شوید یا گزینهٔ Aether را از گزینه‌های اتصال برنامه انتخاب کنید.
+
+کد فعال‌سازی خود را خصوصی نگه دارید و آن را با هیچ‌کس به اشتراک نگذارید.
+
+### شروع کار
+
+1. فایل APK را از [@tizro_vpn_robot](https://t.me/tizro_vpn_robot) دانلود کنید.
+2. آن را روی دستگاه اندرویدی خود نصب کنید.
+3. کد فعال‌سازی دریافتی از ربات را وارد کنید.
+4. هنگام درخواست، اجازهٔ VPN اندروید را تأیید کنید.
+5. روی دکمهٔ اتصال بزنید.
+
+### پشتیبانی
+
+برای دریافت فایل APK، کد فعال‌سازی و راهنمایی برای شروع کار، با ربات رسمی تلگرام در تماس باشید: [@tizro_vpn_robot](https://t.me/tizro_vpn_robot).
