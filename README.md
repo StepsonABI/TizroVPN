@@ -9,7 +9,7 @@ Tizro VPN is an Android VPN app designed to make connecting simple.
 - **Telegram proxy** — local MTProto proxy for Telegram, with port change, fallback port 80 and route check.
 - **Countries** — 34 countries + recommended, Auto / Reality protocol, live ping before connecting and a real speed test after connecting.
 - **Automatic mode** — the app finds a fast config and connects by itself.
-- **Tizro servers** — subscription servers.
+- **Tizro servers** — free for everyone, no subscription lock.
 - **Aether** — WARP, MASQUE, Tor and Psiphon methods, shown by protocol name.
 - **Map & IP** — your current location/IP while disconnected; exit country/IP in green only when really connected.
 - **Themes** — navy/green (default), violet, black/gold, light and neon.
@@ -46,7 +46,7 @@ See [PRIVACY_POLICY.md](https://github.com/StepsonABI/TizroVPN/blob/main/PRIVACY
 - **پروکسی تلگرام** — پروکسی محلی MTProto برای تلگرام، با تغییر پورت، پورت جایگزین ۸۰ و تست مسیر.
 - **کشورها** — ۳۴ کشور + پیشنهادی، پروتکل خودکار/Reality، پینگ زنده قبل از اتصال و تست سرعت واقعی بعد از اتصال.
 - **حالت خودکار** — برنامه خودش کانفیگ پرسرعت پیدا می‌کند و وصل می‌شود.
-- **سرورهای تیزرو** — سرورهای اشتراکی.
+- **سرورهای تیزرو** — رایگان برای همه، بدون قفل اشتراکی.
 - **Aether** — روش‌های WARP، MASQUE، تور و سایفون با اسم پروتکل.
 - **نقشه و آی‌پی** — وقتی قطع هستید مکان و آی‌پی خودتان؛ کشور و آی‌پی خروجی فقط وقتی واقعاً وصل شدید سبز می‌شود.
 - **تم‌ها** — سرمه‌ای سبز (پیش‌فرض)، بنفش، مشکی طلایی، سفید روشن و نئونی.
