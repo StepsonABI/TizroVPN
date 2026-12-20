@@ -6,8 +6,13 @@ Tizro VPN is an Android VPN app designed to make connecting simple.
 
 ### Features
 
-- **Automatic mode** — let the app handle the connection setup for you, so you can connect without working through manual configuration.
-- **Aether** — includes Aether as part of the app's connection options.
+- **Telegram proxy** — local MTProto proxy for Telegram, with port change, fallback port 80 and route check.
+- **Countries** — 34 countries + recommended, Auto / Reality protocol, live ping before connecting and a real speed test after connecting.
+- **Automatic mode** — the app finds a fast config and connects by itself.
+- **Tizro servers** — subscription servers.
+- **Aether** — WARP, MASQUE, Tor and Psiphon methods, shown by protocol name.
+- **Map & IP** — your current location/IP while disconnected; exit country/IP in green only when really connected.
+- **Themes** — navy/green (default), violet, black/gold, light and neon.
 
 ### Download the APK
 
@@ -18,14 +23,17 @@ The latest version is **v1.32**.
 
 ### Getting started
 
-1. Download the APK from the [v1.32 release](https://github.com/StepsonABI/TizroVPN/releases/tag/v1.32) or from [@tizro_vpn_robot](https://t.me/tizro_vpn_robot).
-2. Install it on your Android device.
-3. Allow the Android VPN permission when prompted.
-4. Tap connect.
+1. Download and install the APK on your Android device.
+2. Allow the Android VPN permission when prompted.
+3. Tap connect.
+
+### Privacy
+
+See [PRIVACY_POLICY.md](https://github.com/StepsonABI/TizroVPN/blob/main/PRIVACY_POLICY.md).
 
 ### Support
 
-For the APK and help getting started, contact the official Telegram bot: [@tizro_vpn_robot](https://t.me/tizro_vpn_robot).
+[@tizro_vpn_robot](https://t.me/tizro_vpn_robot)
 
 ---
 
@@ -35,8 +43,13 @@ For the APK and help getting started, contact the official Telegram bot: [@tizro
 
 ### ویژگی‌ها
 
-- **حالت خودکار** — بگذارید برنامه تنظیمات اتصال را برای شما انجام دهد تا بدون پیکربندی دستی بتوانید متصل شوید.
-- **Aether** — گزینهٔ Aether به‌عنوان بخشی از گزینه‌های اتصال برنامه در دسترس است.
+- **پروکسی تلگرام** — پروکسی محلی MTProto برای تلگرام، با تغییر پورت، پورت جایگزین ۸۰ و تست مسیر.
+- **کشورها** — ۳۴ کشور + پیشنهادی، پروتکل خودکار/Reality، پینگ زنده قبل از اتصال و تست سرعت واقعی بعد از اتصال.
+- **حالت خودکار** — برنامه خودش کانفیگ پرسرعت پیدا می‌کند و وصل می‌شود.
+- **سرورهای تیزرو** — سرورهای اشتراکی.
+- **Aether** — روش‌های WARP، MASQUE، تور و سایفون با اسم پروتکل.
+- **نقشه و آی‌پی** — وقتی قطع هستید مکان و آی‌پی خودتان؛ کشور و آی‌پی خروجی فقط وقتی واقعاً وصل شدید سبز می‌شود.
+- **تم‌ها** — سرمه‌ای سبز (پیش‌فرض)، بنفش، مشکی طلایی، سفید روشن و نئونی.
 
 ### دانلود فایل APK
 
@@ -47,11 +60,14 @@ For the APK and help getting started, contact the official Telegram bot: [@tizro
 
 ### شروع کار
 
-1. فایل APK را از [نسخهٔ ۱.۳۲](https://github.com/StepsonABI/TizroVPN/releases/tag/v1.32) یا از [@tizro_vpn_robot](https://t.me/tizro_vpn_robot) دانلود کنید.
-2. آن را روی دستگاه اندرویدی خود نصب کنید.
-3. هنگام درخواست، اجازهٔ VPN اندروید را تأیید کنید.
-4. روی دکمهٔ اتصال بزنید.
+1. فایل APK را دانلود و روی دستگاه اندرویدی نصب کنید.
+2. هنگام درخواست، اجازهٔ VPN اندروید را تأیید کنید.
+3. روی دکمهٔ اتصال بزنید.
+
+### حریم خصوصی
+
+[PRIVACY_POLICY.md](https://github.com/StepsonABI/TizroVPN/blob/main/PRIVACY_POLICY.md)
 
 ### پشتیبانی
 
-برای دریافت فایل APK و راهنمایی برای شروع کار، با ربات رسمی تلگرام در تماس باشید: [@tizro_vpn_robot](https://t.me/tizro_vpn_robot).
+[@tizro_vpn_robot](https://t.me/tizro_vpn_robot)
